@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vansh Singla | FinTech & Quantitative Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-fixed aurora-bg"></div>
+    <canvas id="codeRainCanvas" class="bg-fixed"></canvas>
+    <canvas id="candlestickChart" class="bg-fixed"></canvas>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-bracket">&lt;</span>VS<span class="logo-bracket">/&gt;</span>
+            </a>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#resume" class="resume-btn">📄 Resume</a>
+                <button class="cta-button" onclick="document.getElementById('contact').scrollIntoView()">Let's Talk</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="section-container hero-content">
+                
+                <div class="hero-text fade-in-left">
+                    <div class="available-badge">
+                        <span class="badge-dot"></span> Available for Internships
+                    </div>
+                    <h1 class="glow-text">Bridging <br><span class="highlight-gradient">Code & Finance</span></h1>
+                    <p class="subtitle">Full Stack Developer | Quantitative Analyst | FinTech Builder</p>
+                    <p class="description">
+                        B.Tech CSE '27 @ Lovely Professional University | Co-Founder & CFO @ Zenvest.
+                        I combine technical expertise with financial acumen to create data-driven products.
+                    </p>
+                    <div class="cta-group">
+                        <button class="btn-primary" onclick="document.getElementById('projects').scrollIntoView()">View My Work</button>
+                        <a href="#resume" class="btn-secondary">Download Resume</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual fade-in-right">
+                    <div class="dual-demo-panel">
+                        
+                        <div class="demo-card market-card">
+                            <div class="card-header">
+                                <span class="dot active"></span>
+                                <span class="card-title">Live Market</span>
+                                <span class="status-live">REC ●</span>
+                            </div>
+                            <div class="ticker-content" id="marketTicker">
+                                </div>
+                        </div>
+
+                        <div class="demo-card terminal-card">
+                            <div class="card-header">
+                                <span class="dot active"></span>
+                                <span class="card-title">Trading_Bot.py</span> </div>
+                            <div class="terminal-body" id="pythonTerminal"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <div class="mouse"><div class="wheel"></div></div>
+            </div>
+        </section>
+
+        <section id="about" class="section-about">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">01. About Me</span>
+                    <h2 class="section-title">My Journey</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card fade-in-up">
+                        <div class="about-number">01</div>
+                        <h3>The Beginning</h3>
+                        <p>Started with competitive programming (250+ LeetCode problems) before realizing my true passion lay at the intersection of algorithms and financial markets.</p>
+                    </div>
+                    <div class="about-card fade-in-up" style="transition-delay: 0.1s">
+                        <div class="about-number">02</div>
+                        <h3>The Mission</h3>
+                        <p>Specialize in building data-driven solutions. Leading Zenvest as Co-Founder & CFO to bridge technology with financial literacy for students.</p>
+                    </div>
+                    <div class="about-card fade-in-up" style="transition-delay: 0.2s">
+                        <div class="about-number">03</div>
+                        <h3>The Vision</h3>
+                        <p>Innovating in FinTech. When not coding or analyzing alpha factors, I'm contributing to open-source or mentoring aspiring developers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-skills">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">02. Arsenal</span>
+                    <h2 class="section-title">Technical Stack</h2>
+                </div>
+                
+                <div class="skills-wrapper">
+                    <div class="skill-category fade-in-up">
+                        <div class="cat-header"><h3>⚡ Languages</h3></div>
+                        <div class="skill-list">
+                            <div class="skill-item" data-level="95%"><span class="s-name">Python</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="90%"><span class="s-name">C++</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="88%"><span class="s-name">JavaScript</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="85%"><span class="s-name">TypeScript</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in-up" style="transition-delay: 0.1s">
+                        <div class="cat-header"><h3>🎨 Frontend</h3></div>
+                        <div class="skill-list">
+                            <div class="skill-item" data-level="92%"><span class="s-name">React</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="85%"><span class="s-name">UI/UX Design</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="80%"><span class="s-name">D3.js</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="95%"><span class="s-name">Responsive</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in-up" style="transition-delay: 0.2s">
+                        <div class="cat-header"><h3>🗄️ Backend & Data</h3></div>
+                        <div class="skill-list">
+                            <div class="skill-item" data-level="90%"><span class="s-name">Node.js</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="88%"><span class="s-name">SQL/NoSQL</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="92%"><span class="s-name">Pandas</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="90%"><span class="s-name">NumPy</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in-up" style="transition-delay: 0.3s">
+                        <div class="cat-header"><h3>📈 FinTech</h3></div>
+                        <div class="skill-list">
+                            <div class="skill-item" data-level="88%"><span class="s-name">Algo Trading</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="90%"><span class="s-name">Backtesting</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="85%"><span class="s-name">Portfolio Mgmt</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                            <div class="skill-item" data-level="92%"><span class="s-name">Quant Research</span><div class="s-bar"><div class="s-fill"></div></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section-experience">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">03. Experience</span>
+                    <h2 class="section-title">Leadership & Work</h2>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item fade-in-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="t-header">
+                                <h3>Co-Founder & CFO</h3>
+                                <span class="t-company">Zenvest</span>
+                            </div>
+                            <span class="t-date">2024 - Present</span>
+                            <p>Leading financial strategy, budgeting, and partnerships. Organizing trading simulations and finance workshops for students. Managing team operations and growth initiatives.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="t-header">
+                                <h3>Quantitative Research</h3>
+                                <span class="t-company">WorldQuant University</span>
+                            </div>
+                            <span class="t-date">2024</span>
+                            <p>Developing and backtesting alpha factors for systematic trading strategies. Analyzing historical market data and optimizing algorithmic trading models.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="t-header">
+                                <h3>Full Stack Development</h3>
+                                <span class="t-company">Personal Projects</span>
+                            </div>
+                            <span class="t-date">Ongoing</span>
+                            <p>Building full-stack applications using React, Node.js, and Python. Creating data analysis dashboards and trading platforms with a focus on performance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-projects">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">04. Portfolio</span>
+                    <h2 class="section-title">Featured Work</h2>
+                </div>
+                
+                <div class="projects-grid">
+                    <div class="project-card fade-in-up">
+                        <div class="p-header">
+                            <span class="p-icon">📱</span>
+                            <div class="p-links"><a href="#">GitHub</a><a href="#">Live</a></div>
+                        </div>
+                        <h3>Stock Market Predictor</h3>
+                        <p>ML-powered application predicting market trends using neural networks. Integrated with real-time market data API. Achieved 78% accuracy on historical data.</p>
+                        <div class="p-tech"><span>Python</span><span>TensorFlow</span><span>React</span></div>
+                    </div>
+
+                    <div class="project-card fade-in-up">
+                        <div class="p-header">
+                            <span class="p-icon">📊</span>
+                            <div class="p-links"><a href="#">GitHub</a></div>
+                        </div>
+                        <h3>Quantitative Alpha Research</h3>
+                        <p>Development of alpha factors for systematic trading strategies. Backtesting factor portfolios using historical data. Performance attribution and risk analysis.</p>
+                        <div class="p-tech"><span>Backtrader</span><span>NumPy</span><span>Stats</span></div>
+                    </div>
+
+                    <div class="project-card fade-in-up">
+                        <div class="p-header">
+                            <span class="p-icon">💼</span>
+                            <div class="p-links"><a href="#">GitHub</a></div>
+                        </div>
+                        <h3>Portfolio Analytics Dashboard</h3>
+                        <p>Interactive dashboard for portfolio risk analysis and performance tracking. Real-time monitoring of holdings with automated report generation.</p>
+                        <div class="p-tech"><span>React</span><span>D3.js</span><span>Node.js</span></div>
+                    </div>
+
+                    <div class="project-card fade-in-up">
+                        <div class="p-header">
+                            <span class="p-icon">🤖</span>
+                            <div class="p-links"><a href="#">GitHub</a></div>
+                        </div>
+                        <h3>Automated Trading Bot</h3>
+                        <p>Intelligent trading bot using machine learning to identify opportunities. Implements risk management strategies and portfolio rebalancing.</p>
+                        <div class="p-tech"><span>Python</span><span>Scikit-learn</span><span>APIs</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resume" class="section-resume">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">05. Resume</span>
+                    <h2 class="section-title">My Credentials</h2>
+                </div>
+                <div class="resume-container">
+                    
+                    <div class="resume-preview fade-in-up">
+                        <div class="resume-paper">
+                            <div class="r-header">
+                                <h3>Vansh Singla</h3>
+                                <p>Full Stack Developer & Quantitative Analyst</p>
+                            </div>
+                            <div class="r-body">
+                                <div class="r-section">
+                                    <h4>Education</h4>
+                                    <p>B.Tech CSE '27 @ Lovely Professional University</p>
+                                </div>
+                                <div class="r-section">
+                                    <h4>Key Skills</h4>
+                                    <p>Python • C++ • React • Trading Systems • Data Analysis</p>
+                                </div>
+                                <div class="r-section">
+                                    <h4>Experience</h4>
+                                    <p>Co-Founder Zenvest • WorldQuant Researcher</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="resume-actions fade-in-up">
+                        <a href="resume.pdf" download class="download-large-btn">
+                            <span class="dl-icon">⬇️</span> Download Full Resume (PDF)
+                        </a>
+                        <p class="resume-note">Includes complete project details and contact info.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-contact">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">06. Contact</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="contact-methods fade-in-up">
+                        <a href="mailto:vansh@example.com" class="c-card">
+                            <span class="c-icon">✉️</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>vansh.singla@email.com</p>
+                            </div>
+                        </a>
+                        <a href="https://linkedin.com" class="c-card">
+                            <span class="c-icon">💼</span>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p>Connect professionally</p>
+                            </div>
+                        </a>
+                        <a href="https://github.com" class="c-card">
+                            <span class="c-icon">💻</span>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p>View my code</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <form class="contact-form fade-in-up" id="contactForm">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Vansh Singla. | <a href="#">Privacy</a></p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
